@@ -1,3 +1,4 @@
+import time
 from mininet.topo import Topo
 from mininet.net import Mininet
 from mininet.node import OVSBridge
@@ -27,6 +28,7 @@ def run():
     net.pingAll()
 
     h1.cmd('iperf3 -s &')
+    time.sleep(2)
 
     print("\nNormal traffic")
     print(h2.cmd(f'iperf3 -c {h1.IP()} -t 5'))
