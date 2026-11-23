@@ -1,5 +1,6 @@
 from mininet.topo import Topo
 from mininet.net import Mininet
+from mininet.node import OVSBridge
 from mininet.log import setLogLevel
 
 
@@ -16,7 +17,7 @@ class NetworkTopology(Topo):
 
 
 def run():
-    net = Mininet(topo=NetworkTopology())
+    net = Mininet(topo=NetworkTopology(), switch=OVSBridge, controller=None)
     net.start()
 
     h1, h2, h3 = net.get('h1', 'h2', 'h3')
