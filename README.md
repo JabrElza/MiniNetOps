@@ -1,6 +1,18 @@
 # MiniNetOps
 Python based network simulation, traffic analysis, and performance testing using Mininet, iperf3, and Linux
 
+## Task 1: Network Connectivity
+Ran `python3 project.py` (Mininet: 3 hosts h1/h2/h3 + 1 switch s1).
+`pingAll()` result: **0% dropped (6/6 received)**; all three hosts can reach each other.
+
+![Task 1 - pingAll](img/task1_ping.png)
+
+## Task 2: Normal Traffic
+h1 ran the iperf3 server; h2 ran `iperf3 -c 10.0.0.1 -t 5`.
+Bandwidth: **15.0 Gbits/sec** (sender and receiver, 8.76 GBytes in 5.03 s).
+
+![Task 2 - Normal traffic](img/task2_normal.png)
+
 ## Task 3 - High Traffic Testing
 
 The high traffic test uses five parallel TCP connections from h3 to h1. I ran the test using iperf3 for 5 seconds to measure the total bandwidth.
