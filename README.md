@@ -53,3 +53,20 @@ The modified network showed much lower throughput than the original network. The
 ### Modified Network Results
 
 ![Modified Network Results](img/task4-bandwidth-results.png)
+
+
+### Task 5: Compare Results
+
+
+## Scenario	                                                 Bandwidth
+Normal Traffic	                                           56.9 Gbits/sec
+High Traffic (5 streams)	                                 88.1 Gbits/sec
+After Change, normal traffic (h1 to s1 limited to 5 Mbps)	 3.49 Mbits/sec
+After Change, high traffic (h1 to s1 limited to 5 Mbps)	   2.48 Mbits/sec
+
+
+- What changed: we limited the h1 to s1 link to 5 Mbps with bw=5.
+- Normal traffic after the change: it went from 56.9 Gbits/sec down to 3.49 Mbits/sec, which is over 16,000 times lower.
+- High traffic after the change: it went from 88.1 Gbits/sec down to 2.48 Mbits/sec. All 5 streams share the same 5 Mbps link. The receiver also needed 6.77 seconds instead of 5.
+- Normal vs high before the change: the 5 streams gave a higher total (88.1 vs 56.9 Gbits/sec), but each stream was slower (about 16 to 19 Gbits/sec) and had 565 retransmissions while the single stream had 0.
+
