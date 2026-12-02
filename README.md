@@ -55,7 +55,7 @@ The modified network showed much lower throughput than the original network. The
 ![Modified Network Results](img/task4-bandwidth-results.png)
 
 
-### Task 5: Compare Results
+### Compare Results
 <table> <tr> <th align="left">Scenario</th> <th align="left">Command</th> <th align="left">Bandwidth</th> </tr> <tr> <td>Normal traffic</td> <td><code>iperf3 -c 10.0.0.1 -t 5</code></td> <td>56.9 Gbits/sec</td> </tr> <tr> <td>High traffic</td> <td><code>iperf3 -c 10.0.0.1 -P 5 -t 5</code></td> <td>88.1 Gbits/sec</td> </tr> <tr> <td>After change, normal traffic</td> <td><code>iperf3 -c 10.0.0.1 -t 5</code></td> <td>3.49 Mbits/sec</td> </tr> <tr> <td>After change, high traffic</td> <td><code>iperf3 -c 10.0.0.1 -P 5 -t 5</code></td> <td>2.48 Mbits/sec</td> </tr> </table>
 
 All numbers are from the receiver. For high traffic we used the [SUM] line.
