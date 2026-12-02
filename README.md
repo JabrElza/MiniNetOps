@@ -58,11 +58,11 @@ The modified network showed much lower throughput than the original network. The
 ### Task 5: Compare Results
 
 
-## Scenario	                                                 Bandwidth
-Normal Traffic	                                           56.9 Gbits/sec
-High Traffic (5 streams)	                                 88.1 Gbits/sec
-After Change, normal traffic (h1 to s1 limited to 5 Mbps)	 3.49 Mbits/sec
-After Change, high traffic (h1 to s1 limited to 5 Mbps)	   2.48 Mbits/sec
+Scenario	Command	Bandwidth
+Normal traffic	iperf3 -c 10.0.0.1 -t 5	56.9 Gbits/sec
+High traffic	iperf3 -c 10.0.0.1 -P 5 -t 5	88.1 Gbits/sec
+After change, normal traffic	iperf3 -c 10.0.0.1 -t 5	3.49 Mbits/sec
+After change, high traffic	iperf3 -c 10.0.0.1 -P 5 -t 5	2.48 Mbits/sec
 
 
 - What changed: we limited the h1 to s1 link to 5 Mbps with bw=5.
