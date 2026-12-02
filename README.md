@@ -62,7 +62,7 @@ All numbers are from the receiver. For high traffic we used the [SUM] line.
 
 For the change we limited the h1 to s1 link to 5 Mbps with bw=5.
 
-Normal traffic went from 56.9 Gbits/sec down to 3.49 Mbits/sec, which is over 16,000 times lower.
-High traffic went from 88.1 Gbits/sec down to 2.48 Mbits/sec. The 5 streams all share the same 5 Mbps link, and the receiver took 6.77 seconds instead of 5.
-Before the change, the 5 streams gave a higher total than 1 stream (88.1 vs 56.9 Gbits/sec), but each stream was slower (about 16 to 19 Gbits/sec). They also had 565 retransmissions, while the single stream had 0.
+- Normal traffic went from 56.9 Gbits/sec down to 3.49 Mbits/sec, which is over 16,000 times lower.
+- High traffic went from 88.1 Gbits/sec down to 2.48 Mbits/sec. The 5 streams all share the same 5 Mbps link, and the receiver took 6.77 seconds instead of 5.
+- Before the change, the 5 streams gave a higher total than 1 stream (88.1 vs 56.9 Gbits/sec), but each stream was slower (about 16 to 19 Gbits/sec). They also had 565 retransmissions, while the single stream had 0.
 
